@@ -1,0 +1,313 @@
+{
+ "meta": {
+  "name": "pet-vaccination-schedules",
+  "description": "Typical vaccination schedules for dogs, cats and rabbits: core/non-core vaccines, first-dose age, intervals, boosters, preparation rules — 0.9 preview: compiled from the vet-reviewed BioVet knowledge base and international guidance (WSAVA/AAHA), formal veterinary sign-off pending.",
+  "version": "0.9.0",
+  "license": "CC-BY-4.0",
+  "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
+  "reviewed_by": "PENDING veterinary review (BioVet clinic network)",
+  "last_review": null,
+  "disclaimer": "Typical schedules for a healthy animal. The exact plan is chosen by a veterinarian based on the specific vaccine brand, region and the animal's health. Educational reference, not a prescription.",
+  "region_note": "Compiled for the Russian Federation practice context; rabies legal requirements differ by country.",
+  "review_status": "pending"
+ },
+ "schedules": [
+  {
+   "id": "dog-core-complex",
+   "species": "dog",
+   "category": "core",
+   "vaccine": {
+    "en": "Core combination vaccine (DHPPi+L)",
+    "ru": "Комплексная вакцина"
+   },
+   "protects_against": {
+    "en": [
+     "canine distemper",
+     "parvovirus enteritis",
+     "infectious hepatitis (adenovirus)",
+     "parainfluenza",
+     "leptospirosis"
+    ],
+    "ru": [
+     "чума плотоядных",
+     "парвовирусный энтерит",
+     "инфекционный гепатит (аденовирус)",
+     "парагрипп",
+     "лептоспироз"
+    ]
+   },
+   "first_dose_age_weeks": 8,
+   "series": [
+    {
+     "step": 1,
+     "when": {
+      "age_weeks": 8
+     },
+     "note": {
+      "en": "First combination dose",
+      "ru": "Первая комплексная вакцинация"
+     }
+    },
+    {
+     "step": 2,
+     "when": {
+      "age_weeks": 12
+     },
+     "note": {
+      "en": "Booster; rabies is usually given at the same visit",
+      "ru": "Ревакцинация; обычно в этот же визит — прививка от бешенства"
+     }
+    }
+   ],
+   "revaccination_interval_months": 12,
+   "notes": {
+    "en": "Annual revaccination thereafter. If the puppy starts later than 12 weeks, the vet compresses the series (two doses 3–4 weeks apart).",
+    "ru": "Далее — ежегодная ревакцинация. Если щенок начинает позже 12 недель, врач сжимает серию (две дозы с интервалом 3–4 недели)."
+   },
+   "sources": [
+    "https://wsava.org/global-guidelines/vaccination-guidelines/",
+    "https://bio.vet/wiki/privivki/sobaki/kalendar/"
+   ]
+  },
+  {
+   "id": "dog-rabies",
+   "species": "dog",
+   "category": "core",
+   "vaccine": {
+    "en": "Rabies vaccine",
+    "ru": "Вакцина от бешенства"
+   },
+   "protects_against": {
+    "en": [
+     "rabies"
+    ],
+    "ru": [
+     "бешенство"
+    ]
+   },
+   "first_dose_age_weeks": 12,
+   "series": [
+    {
+     "step": 1,
+     "when": {
+      "age_weeks": 12
+     },
+     "note": {
+      "en": "Usually combined with the second core visit",
+      "ru": "Обычно совмещается со вторым визитом комплексной вакцинации"
+     }
+    }
+   ],
+   "revaccination_interval_months": 12,
+   "legal_note": {
+    "en": "In Russia rabies vaccination is legally required for dogs; it is also mandatory for travel and official paperwork.",
+    "ru": "В РФ прививка от бешенства обязательна для собак; без неё не оформить перевозку и ветеринарные документы."
+   },
+   "notes": {
+    "en": "Annual revaccination in RF practice (some vaccines allow 2–3-year intervals where regulation permits — the vet decides).",
+    "ru": "В практике РФ — ежегодная ревакцинация (у части вакцин допустим интервал 2–3 года, где это разрешено — решает врач)."
+   },
+   "sources": [
+    "https://wsava.org/global-guidelines/vaccination-guidelines/",
+    "https://bio.vet/wiki/privivki/sobaki/kalendar/"
+   ]
+  },
+  {
+   "id": "cat-core-complex",
+   "species": "cat",
+   "category": "core",
+   "vaccine": {
+    "en": "Core combination vaccine (RCP)",
+    "ru": "Комплексная вакцина"
+   },
+   "protects_against": {
+    "en": [
+     "panleukopenia",
+     "viral rhinotracheitis (herpesvirus)",
+     "calicivirus"
+    ],
+    "ru": [
+     "панлейкопения",
+     "ринотрахеит (герпесвирус)",
+     "калицивироз"
+    ]
+   },
+   "first_dose_age_weeks": 8,
+   "series": [
+    {
+     "step": 1,
+     "when": {
+      "age_weeks": 8
+     },
+     "note": {
+      "en": "First combination dose",
+      "ru": "Первая комплексная вакцинация"
+     }
+    },
+    {
+     "step": 2,
+     "when": {
+      "age_weeks": 12
+     },
+     "note": {
+      "en": "Booster; rabies is usually given at the same visit",
+      "ru": "Ревакцинация; обычно в этот же визит — прививка от бешенства"
+     }
+    }
+   ],
+   "revaccination_interval_months": 12,
+   "notes": {
+    "en": "Annual revaccination thereafter, including indoor-only cats: owners bring pathogens home on shoes and clothes.",
+    "ru": "Далее — ежегодная ревакцинация, в том числе для домашних кошек без выгула: возбудителей приносят домой на обуви и одежде."
+   },
+   "sources": [
+    "https://wsava.org/global-guidelines/vaccination-guidelines/",
+    "https://bio.vet/wiki/privivki/koshki/kalendar/"
+   ]
+  },
+  {
+   "id": "cat-rabies",
+   "species": "cat",
+   "category": "core",
+   "vaccine": {
+    "en": "Rabies vaccine",
+    "ru": "Вакцина от бешенства"
+   },
+   "protects_against": {
+    "en": [
+     "rabies"
+    ],
+    "ru": [
+     "бешенство"
+    ]
+   },
+   "first_dose_age_weeks": 12,
+   "series": [
+    {
+     "step": 1,
+     "when": {
+      "age_weeks": 12
+     },
+     "note": {
+      "en": "Usually combined with the second core visit",
+      "ru": "Обычно совмещается со вторым визитом комплексной вакцинации"
+     }
+    }
+   ],
+   "revaccination_interval_months": 12,
+   "legal_note": {
+    "en": "Required for travel and official veterinary paperwork in Russia.",
+    "ru": "Обязательна для перевозки и оформления ветеринарных документов в РФ."
+   },
+   "notes": {
+    "en": "Annual revaccination in RF practice.",
+    "ru": "В практике РФ — ежегодная ревакцинация."
+   },
+   "sources": [
+    "https://wsava.org/global-guidelines/vaccination-guidelines/",
+    "https://bio.vet/wiki/privivki/koshki/kalendar/"
+   ]
+  },
+  {
+   "id": "cat-noncore-chlamydia-felv",
+   "species": "cat",
+   "category": "non-core",
+   "vaccine": {
+    "en": "Non-core vaccines (chlamydia, FeLV)",
+    "ru": "Дополнительные вакцины (хламидиоз, вирусный лейкоз)"
+   },
+   "protects_against": {
+    "en": [
+     "chlamydiosis",
+     "feline leukemia (FeLV)"
+    ],
+    "ru": [
+     "хламидиоз",
+     "вирусный лейкоз кошек (FeLV)"
+    ]
+   },
+   "first_dose_age_weeks": 8,
+   "series": [],
+   "revaccination_interval_months": 12,
+   "notes": {
+    "en": "By veterinarian's recommendation based on lifestyle: outdoor access, multi-cat households, catteries. Chlamydia is often included in combination vaccines.",
+    "ru": "По назначению врача с учётом образа жизни: выгул, много кошек в доме, питомники. Хламидиоз часто входит в состав комплексных вакцин."
+   },
+   "sources": [
+    "https://wsava.org/global-guidelines/vaccination-guidelines/"
+   ]
+  },
+  {
+   "id": "rabbit-myxo-rhd",
+   "species": "rabbit",
+   "category": "core",
+   "vaccine": {
+    "en": "Myxomatosis + RHD (associated vaccine)",
+    "ru": "Миксоматоз + ВГБК (ассоциированная вакцина)"
+   },
+   "protects_against": {
+    "en": [
+     "myxomatosis",
+     "rabbit haemorrhagic disease (RHD)"
+    ],
+    "ru": [
+     "миксоматоз",
+     "вирусная геморрагическая болезнь кроликов (ВГБК)"
+    ]
+   },
+   "first_dose_age_weeks": 6,
+   "series": [
+    {
+     "step": 1,
+     "when": {
+      "age_weeks": 6
+     },
+     "note": {
+      "en": "First dose at 4–6 weeks (associated vaccine); with separate vaccines the vet spaces them ~2 weeks apart",
+      "ru": "Первая вакцинация в 4–6 недель (ассоциированная); при раздельных вакцинах врач разносит их на ~2 недели"
+     }
+    },
+    {
+     "step": 2,
+     "when": {
+      "offset_months": 3
+     },
+     "note": {
+      "en": "Booster after 3 months — required by some vaccine brands (the vet confirms)",
+      "ru": "Ревакцинация через 3 месяца — обязательна у части вакцин (уточняет врач)"
+     }
+    }
+   ],
+   "revaccination_interval_months": 12,
+   "notes": {
+    "en": "Both diseases are almost always fatal and incurable; indoor rabbits are also at risk (mosquito-borne, virus survives on shoes/hay). In regions with active myxomatosis the vet may recommend 6–9-month intervals during the warm season. Rabies is not part of the routine rabbit schedule (travel paperwork only).",
+    "ru": "Обе болезни почти всегда смертельны и не лечатся; домашние кролики тоже в зоне риска (комары, вирус на обуви и сене). В регионах с активным миксоматозом врач может рекомендовать интервал 6–9 месяцев в тёплый сезон. Бешенство в типовую схему кролика не входит (только для перевозки)."
+   },
+   "sources": [
+    "https://bio.vet/wiki/privivki/kroliki/kalendar/"
+   ]
+  },
+  {
+   "id": "prep-rules-all",
+   "species": "all",
+   "category": "preparation",
+   "vaccine": {
+    "en": "Preparation rules (any vaccination)",
+    "ru": "Правила подготовки (любая вакцинация)"
+   },
+   "protects_against": {
+    "en": [],
+    "ru": []
+   },
+   "series": [],
+   "notes": {
+    "en": "Vaccinate only healthy animals (vet exam before every shot). Deworm 10–14 days before vaccination — parasites blunt the immune response. Stay near the clinic 15–20 minutes after the shot (rare allergic reactions develop within minutes). Entries go into the vaccination passport.",
+    "ru": "Прививают только здоровых животных (осмотр врача перед каждой прививкой). Дегельминтизация за 10–14 дней до вакцинации — паразиты ослабляют иммунный ответ. После укола 15–20 минут рядом с клиникой (редкие аллергические реакции развиваются в первые минуты). Отметки — в ветеринарный паспорт."
+   },
+   "sources": [
+    "https://bio.vet/wiki/privivki/koshki/kotyata/",
+    "https://bio.vet/wiki/privivki/kroliki/kalendar/"
+   ]
+  }
+ ]
+}
