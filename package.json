@@ -1,6 +1,6 @@
 {
   "name": "pet-vaccination-schedules",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Vet-reviewed typical vaccination schedules for dogs, cats and rabbits",
   "type": "module",
   "main": "data/schedules.json",
