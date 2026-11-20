@@ -2,14 +2,15 @@
  "meta": {
   "name": "pet-vaccination-schedules",
   "description": "Typical vaccination schedules for dogs, cats and rabbits: core/non-core vaccines, first-dose age, intervals, boosters, preparation rules — 0.9 preview: compiled from the vet-reviewed BioVet knowledge base and international guidance (WSAVA/AAHA), formal veterinary sign-off pending.",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "license": "CC-BY-4.0",
   "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
   "reviewed_by": "PENDING veterinary review (BioVet clinic network)",
   "last_review": null,
   "disclaimer": "Typical schedules for a healthy animal. The exact plan is chosen by a veterinarian based on the specific vaccine brand, region and the animal's health. Educational reference, not a prescription.",
   "region_note": "Compiled for the Russian Federation practice context; rabies legal requirements differ by country.",
-  "review_status": "pending"
+  "review_status": "pending",
+  "changes_0_9_1": "2026-11-20: veterinarian review packs 30–31 (BioVet) — the puppy core series has three doses ending at 16 weeks (WSAVA); canine coronavirus is present only in some combination vaccines. The rest of the dataset is still pending formal sign-off."
  },
  "schedules": [
   {
@@ -23,14 +24,14 @@
    "protects_against": {
     "en": [
      "canine distemper",
-     "parvovirus enteritis",
+     "parvovirus enteritis (some vaccines also cover canine coronavirus)",
      "infectious hepatitis (adenovirus)",
      "parainfluenza",
      "leptospirosis"
     ],
     "ru": [
      "чума плотоядных",
-     "парвовирусный энтерит",
+     "парвовирусный энтерит (часть вакцин — и коронавирусный)",
      "инфекционный гепатит (аденовирус)",
      "парагрипп",
      "лептоспироз"
@@ -56,6 +57,16 @@
      "note": {
       "en": "Booster; rabies is usually given at the same visit",
       "ru": "Ревакцинация; обычно в этот же визит — прививка от бешенства"
+     }
+    },
+    {
+     "step": 3,
+     "when": {
+      "age_weeks": 16
+     },
+     "note": {
+      "en": "Final dose of the puppy series — WSAVA recommends ending the series at 16 weeks or later",
+      "ru": "Завершающая прививка щенячьего курса — по рекомендациям WSAVA курс заканчивают не раньше 16 недель"
      }
     }
    ],
