@@ -2,7 +2,7 @@
  "meta": {
   "name": "pet-vaccination-schedules",
   "description": "Typical vaccination schedules for dogs, cats and rabbits: core/non-core vaccines, first-dose age, intervals, boosters, preparation rules — 0.9 preview: compiled from the vet-reviewed BioVet knowledge base and international guidance (WSAVA/AAHA), formal veterinary sign-off pending.",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "license": "CC-BY-4.0",
   "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
   "reviewed_by": "PENDING veterinary review (BioVet clinic network)",
@@ -10,7 +10,8 @@
   "disclaimer": "Typical schedules for a healthy animal. The exact plan is chosen by a veterinarian based on the specific vaccine brand, region and the animal's health. Educational reference, not a prescription.",
   "region_note": "Compiled for the Russian Federation practice context; rabies legal requirements differ by country.",
   "review_status": "pending",
-  "changes_0_9_1": "2026-11-20: veterinarian review packs 30–31 (BioVet) — the puppy core series has three doses ending at 16 weeks (WSAVA); canine coronavirus is present only in some combination vaccines. The rest of the dataset is still pending formal sign-off."
+  "changes_0_9_1": "2026-11-20: veterinarian review packs 30–31 (BioVet) — the puppy core series has three doses ending at 16 weeks (WSAVA); canine coronavirus is present only in some combination vaccines. The rest of the dataset is still pending formal sign-off.",
+  "changes_0_9_2": "2026-12-08: pre-vaccination deworming window changed from 10–14 to 7–14 days before the vaccination visit, in line with the current client guidance of the BioVet clinic network. The rest of the dataset is still pending formal sign-off."
  },
  "schedules": [
   {
@@ -312,8 +313,8 @@
    },
    "series": [],
    "notes": {
-    "en": "Vaccinate only healthy animals (vet exam before every shot). Deworm 10–14 days before vaccination — parasites blunt the immune response. Stay near the clinic 15–20 minutes after the shot (rare allergic reactions develop within minutes). Entries go into the vaccination passport.",
-    "ru": "Прививают только здоровых животных (осмотр врача перед каждой прививкой). Дегельминтизация за 10–14 дней до вакцинации — паразиты ослабляют иммунный ответ. После укола 15–20 минут рядом с клиникой (редкие аллергические реакции развиваются в первые минуты). Отметки — в ветеринарный паспорт."
+    "en": "Vaccinate only healthy animals (vet exam before every shot). Deworm 7–14 days before vaccination — parasites blunt the immune response. Stay near the clinic 15–20 minutes after the shot (rare allergic reactions develop within minutes). Entries go into the vaccination passport.",
+    "ru": "Прививают только здоровых животных (осмотр врача перед каждой прививкой). Дегельминтизация за 7–14 дней до вакцинации — паразиты ослабляют иммунный ответ. После укола 15–20 минут рядом с клиникой (редкие аллергические реакции развиваются в первые минуты). Отметки — в ветеринарный паспорт."
    },
    "sources": [
     "https://bio.vet/wiki/privivki/koshki/kotyata/",
