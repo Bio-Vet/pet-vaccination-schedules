@@ -23,5 +23,6 @@ for (const it of d.schedules ?? []) {
 	}
 	if (!Array.isArray(it.sources) || !it.sources.length) err(`${at}: sources required`);
 }
+if (d.meta?.changelog?.at(-1)?.version !== d.meta?.version) err("meta.changelog: last entry must describe meta.version");
 if (errors.length) { console.error(`✗ ${errors.length}:`); errors.forEach((e) => console.error(" -", e)); process.exit(1); }
 console.log(`✓ ${d.schedules.length} schedules valid`);

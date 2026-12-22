@@ -1,8 +1,8 @@
 {
  "meta": {
   "name": "pet-vaccination-schedules",
-  "description": "Typical vaccination schedules for dogs, cats and rabbits: core/non-core vaccines, first-dose age, intervals, boosters, preparation rules — 0.9 preview: compiled from the vet-reviewed BioVet knowledge base and international guidance (WSAVA/AAHA), formal veterinary sign-off pending.",
-  "version": "0.9.2",
+  "description": "Typical vaccination schedules for dogs, cats, rabbits and ferrets: core/non-core vaccines, first-dose age, intervals, boosters, preparation rules — 0.9 preview: compiled from the vet-reviewed BioVet knowledge base and international guidance (WSAVA/AAHA), formal veterinary sign-off pending.",
+  "version": "0.9.3",
   "license": "CC-BY-4.0",
   "attribution": "BioVet veterinary clinic network, Moscow — https://bio.vet",
   "reviewed_by": "PENDING veterinary review (BioVet clinic network)",
@@ -10,8 +10,36 @@
   "disclaimer": "Typical schedules for a healthy animal. The exact plan is chosen by a veterinarian based on the specific vaccine brand, region and the animal's health. Educational reference, not a prescription.",
   "region_note": "Compiled for the Russian Federation practice context; rabies legal requirements differ by country.",
   "review_status": "pending",
+  "review_by_species": {
+   "dog": "Puppy series confirmed by BioVet veterinarians on 2026-11-20 (review packs 30–31); the calendar page it follows was last checked on 2026-12-21.",
+   "cat": "Rabies row and dose-count note follow pages checked by BioVet veterinarians on 2026-12-02 and 2026-12-21. The kitten series itself (two or three doses) is still being agreed by the vets.",
+   "rabbit": "Follows pages checked by BioVet veterinarians on 2026-09-10; mortality figures — 2026-12-21.",
+   "ferret": "Follows pages checked by BioVet veterinarians on 2026-09-10 and 2026-12-21."
+  },
   "changes_0_9_1": "2026-11-20: veterinarian review packs 30–31 (BioVet) — the puppy core series has three doses ending at 16 weeks (WSAVA); canine coronavirus is present only in some combination vaccines. The rest of the dataset is still pending formal sign-off.",
-  "changes_0_9_2": "2026-12-08: pre-vaccination deworming window changed from 10–14 to 7–14 days before the vaccination visit, in line with the current client guidance of the BioVet clinic network. The rest of the dataset is still pending formal sign-off."
+  "changes_0_9_2": "2026-12-08: pre-vaccination deworming window changed from 10–14 to 7–14 days before the vaccination visit, in line with the current client guidance of the BioVet clinic network. The rest of the dataset is still pending formal sign-off.",
+  "changelog": [
+   {
+    "version": "0.9.0",
+    "date": "2026-09-18",
+    "changes": "First preview: 7 records for dogs, cats and rabbits, sign-off pending."
+   },
+   {
+    "version": "0.9.1",
+    "date": "2026-11-20",
+    "changes": "Puppy core series has three doses ending at 16 weeks (WSAVA); canine coronavirus is present only in some combination vaccines."
+   },
+   {
+    "version": "0.9.2",
+    "date": "2026-12-08",
+    "changes": "Pre-vaccination deworming window: 7–14 days before the visit (was 10–14)."
+   },
+   {
+    "version": "0.9.3",
+    "date": "2026-12-23",
+    "changes": "Added: two ferret schedules (canine distemper, rabies; both notes quote Merck's advice to give the two vaccines on different days, and the distemper one its warning about vaccines made on ferret or mink cell culture), the WSAVA 26-week revaccination for puppies, the WSAVA 16-week advice for the last kitten dose, a note that some rabies vaccines need two primary doses, meta.review_by_species. Corrected: rabbits get the first dose from 6 weeks — 4 weeks only in affected areas (was \"at 4–6 weeks\"); RHD and myxomatosis mortality given in figures (was \"almost always fatal\"); rabies vaccination is legally required in Russia for cats too, not only for travel papers. No id, dose age or interval of the existing schedules changed. The dataset is still a 0.9 preview without formal sign-off."
+   }
+  ]
  },
  "schedules": [
   {
@@ -73,8 +101,8 @@
    ],
    "revaccination_interval_months": 12,
    "notes": {
-    "en": "Annual revaccination thereafter. If the puppy starts later than 12 weeks, the vet compresses the series (two doses 3–4 weeks apart).",
-    "ru": "Далее — ежегодная ревакцинация. Если щенок начинает позже 12 недель, врач сжимает серию (две дозы с интервалом 3–4 недели)."
+    "en": "WSAVA suggests revaccinating with the combination vaccine at 26 weeks (about 6 months) instead of waiting a year — this closes a possible window of susceptibility. It is given on the vet's schedule; in BioVet practice the vaccination at 12 months stays. Annual revaccination thereafter. If the puppy starts later than 12 weeks, the vet compresses the series (two doses 3–4 weeks apart).",
+    "ru": "WSAVA предлагает не ждать года и провести ревакцинацию комплексом в 26 недель (примерно 6 месяцев) — это закрывает возможное «окно восприимчивости». Её ставят по схеме врача; плановую прививку в 12 месяцев она не отменяет. Далее — ежегодная ревакцинация. Если щенок начинает позже 12 недель, врач сжимает серию (две дозы с интервалом 3–4 недели)."
    },
    "sources": [
     "https://wsava.org/global-guidelines/vaccination-guidelines/",
@@ -116,12 +144,13 @@
     "ru": "В РФ прививка от бешенства обязательна для собак; без неё не оформить перевозку и ветеринарные документы."
    },
    "notes": {
-    "en": "Annual revaccination in RF practice (some vaccines allow 2–3-year intervals where regulation permits — the vet decides).",
-    "ru": "В практике РФ — ежегодная ревакцинация (у части вакцин допустим интервал 2–3 года, где это разрешено — решает врач)."
+    "en": "With some vaccines the manufacturer's primary course is two doses 3–4 weeks apart — the vet says which scheme applies. Annual revaccination in RF practice (some vaccines allow 2–3-year intervals where regulation permits — the vet decides).",
+    "ru": "У части вакцин первичный курс по инструкции — две дозы с интервалом 3–4 недели: какая схема нужна, скажет врач. В практике РФ — ежегодная ревакцинация (у части вакцин допустим интервал 2–3 года, где это разрешено — решает врач)."
    },
    "sources": [
     "https://wsava.org/global-guidelines/vaccination-guidelines/",
-    "https://bio.vet/wiki/privivki/sobaki/kalendar/"
+    "https://bio.vet/wiki/privivki/sobaki/kalendar/",
+    "https://bio.vet/wiki/privivki/sobaki/ot-beshenstva/"
    ]
   },
   {
@@ -169,12 +198,13 @@
    ],
    "revaccination_interval_months": 12,
    "notes": {
-    "en": "Annual revaccination thereafter, including indoor-only cats: owners bring pathogens home on shoes and clothes.",
-    "ru": "Далее — ежегодная ревакцинация, в том числе для домашних кошек без выгула: возбудителей приносят домой на обуви и одежде."
+    "en": "The number of doses depends on the vaccine (2–3); WSAVA recommends that the last dose of the kitten series be given at 16 weeks of age or later — the vet sets the final plan. Annual revaccination thereafter, including indoor-only cats: owners bring pathogens home on shoes and clothes.",
+    "ru": "Число доз зависит от вакцины (2–3); WSAVA рекомендует, чтобы последняя прививка курса котёнка пришлась на возраст 16 недель или старше, — окончательный график назначает врач. Далее — ежегодная ревакцинация, в том числе для домашних кошек без выгула: возбудителей приносят домой на обуви и одежде."
    },
    "sources": [
     "https://wsava.org/global-guidelines/vaccination-guidelines/",
-    "https://bio.vet/wiki/privivki/koshki/kalendar/"
+    "https://bio.vet/wiki/privivki/koshki/kalendar/",
+    "https://bio.vet/wiki/privivki/koshki/kotyata/"
    ]
   },
   {
@@ -208,16 +238,17 @@
    ],
    "revaccination_interval_months": 12,
    "legal_note": {
-    "en": "Required for travel and official veterinary paperwork in Russia.",
-    "ru": "Обязательна для перевозки и оформления ветеринарных документов в РФ."
+    "en": "In Russia rabies vaccination is legally required for cats, including indoor-only ones; it is also mandatory for travel and official veterinary paperwork.",
+    "ru": "В РФ прививка от бешенства обязательна по закону и для кошек, в том числе домашних; без неё не оформить перевозку и ветеринарные документы."
    },
    "notes": {
-    "en": "Annual revaccination in RF practice.",
-    "ru": "В практике РФ — ежегодная ревакцинация."
+    "en": "With some vaccines the manufacturer's primary course is two doses 2–4 weeks apart — the vet says which scheme applies. Annual revaccination in RF practice.",
+    "ru": "У части вакцин первичный курс по инструкции — две дозы с интервалом 2–4 недели: какая схема нужна, скажет врач. В практике РФ — ежегодная ревакцинация."
    },
    "sources": [
     "https://wsava.org/global-guidelines/vaccination-guidelines/",
-    "https://bio.vet/wiki/privivki/koshki/kalendar/"
+    "https://bio.vet/wiki/privivki/koshki/kalendar/",
+    "https://bio.vet/wiki/privivki/koshki/ot-beshenstva/"
    ]
   },
   {
@@ -275,8 +306,8 @@
       "age_weeks": 6
      },
      "note": {
-      "en": "First dose at 4–6 weeks (associated vaccine); with separate vaccines the vet spaces them ~2 weeks apart",
-      "ru": "Первая вакцинация в 4–6 недель (ассоциированная); при раздельных вакцинах врач разносит их на ~2 недели"
+      "en": "First dose from 6 weeks (45 days) in a healthy kit of about 0.5 kg (associated vaccine); from 4 weeks only in areas affected by myxomatosis or RHD, by the veterinarian's decision; with separate vaccines the vet spaces them ~2 weeks apart",
+      "ru": "Первая вакцинация с 6 недель (45 дней), если крольчонок здоров и весит около 0,5 кг (ассоциированная вакцина); с 4 недель — только в районах, неблагополучных по миксоматозу и ВГБК, по решению врача; при раздельных вакцинах врач разносит их на ~2 недели"
      }
     },
     {
@@ -292,11 +323,121 @@
    ],
    "revaccination_interval_months": 12,
    "notes": {
-    "en": "Both diseases are almost always fatal and incurable; indoor rabbits are also at risk (mosquito-borne, virus survives on shoes/hay). In regions with active myxomatosis the vet may recommend 6–9-month intervals during the warm season. Rabies is not part of the routine rabbit schedule (travel paperwork only).",
-    "ru": "Обе болезни почти всегда смертельны и не лечатся; домашние кролики тоже в зоне риска (комары, вирус на обуви и сене). В регионах с активным миксоматозом врач может рекомендовать интервал 6–9 месяцев в тёплый сезон. Бешенство в типовую схему кролика не входит (только для перевозки)."
+    "en": "Both diseases are incurable and often fatal: RHD kills up to 90% of affected rabbits, myxomatosis 20–100% depending on the virus strain; indoor rabbits are also at risk (mosquito-borne, virus survives on shoes/hay). In regions with active myxomatosis the vet may recommend 6–9-month intervals during the warm season. Rabies is not part of the routine rabbit schedule (travel paperwork only).",
+    "ru": "Обе болезни не лечатся и часто заканчиваются гибелью: при ВГБК погибают до 90 % заболевших кроликов, при миксоматозе — от 20 до 100 % в зависимости от штамма вируса; домашние кролики тоже в зоне риска (комары, вирус на обуви и сене). В регионах с активным миксоматозом врач может рекомендовать интервал 6–9 месяцев в тёплый сезон. Бешенство в типовую схему кролика не входит (только для перевозки)."
    },
    "sources": [
-    "https://bio.vet/wiki/privivki/kroliki/kalendar/"
+    "https://bio.vet/wiki/privivki/kroliki/kalendar/",
+    "https://bio.vet/wiki/privivki/kroliki/vgbk-i-miksomatoz/",
+    "https://bio.vet/wiki/voprosy/gryzuny/nuzhny-li-privivki-gryzunam/",
+    "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.07.01_MYXO.pdf",
+    "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahm/3.07.02_RHD.pdf"
+   ]
+  },
+  {
+   "id": "ferret-distemper",
+   "species": "ferret",
+   "category": "core",
+   "vaccine": {
+    "en": "Canine distemper (canine combination vaccine)",
+    "ru": "Чума плотоядных (комплексная вакцина для собак)"
+   },
+   "protects_against": {
+    "en": [
+     "canine distemper"
+    ],
+    "ru": [
+     "чума плотоядных"
+    ]
+   },
+   "first_dose_age_weeks": 8,
+   "series": [
+    {
+     "step": 1,
+     "when": {
+      "age_weeks": 8
+     },
+     "note": {
+      "en": "First dose at 8–9 weeks",
+      "ru": "Первая прививка — в 8–9 недель"
+     }
+    },
+    {
+     "step": 2,
+     "when": {
+      "age_weeks": 12
+     },
+     "note": {
+      "en": "Repeat of the combination vaccine",
+      "ru": "Повтор комплексной вакцины"
+     }
+    },
+    {
+     "step": 3,
+     "when": {
+      "age_weeks": 16
+     },
+     "note": {
+      "en": "Final dose of the primary course — not earlier than 16 weeks",
+      "ru": "Завершающая доза первичного курса — не раньше 16 недель"
+     }
+    }
+   ],
+   "revaccination_interval_months": 12,
+   "notes": {
+    "en": "Annual revaccination for life, including indoor-only ferrets: distemper is carried home on shoes and clothes, and mortality in ferrets is close to 100%. No vaccine is registered specifically for ferrets in Russia, so vets use canine combination vaccines; the full labelled volume is given — it is not reduced for the small body weight. For an adult with an unknown history the vet chooses the scheme. Ferrets are prone to anaphylactic reactions: stay in the clinic 20–30 minutes after the shot. The product is chosen only by a vet: Merck warns that some dog distemper vaccines (ferret or mink cell culture) can cause the disease in ferrets. Merck advises giving the distemper and rabies vaccines on different days to lower the risk of a reaction; if both are due at 12 weeks, the vet decides on the spacing.",
+    "ru": "Ревакцинация — ежегодно, пожизненно, в том числе хорькам, которые не выходят на улицу: чуму приносят домой на обуви и одежде, а летальность у хорьков близка к 100 %. Вакцины, зарегистрированной именно для хорьков, в РФ нет — используют комплексные вакцины для собак; вводят полный объём по инструкции, под маленький вес его не уменьшают. Взрослому хорьку с неизвестной историей прививок схему выбирает врач. Хорьки склонны к анафилактическим реакциям: после укола — 20–30 минут в клинике. Препарат выбирает только врач: по данным Merck, часть собачьих вакцин от чумы (на культуре клеток хорька или норки) может вызвать у хорька саму болезнь. Merck советует вводить вакцины от чумы и от бешенства в разные дни, чтобы снизить риск реакции: если в 12 недель подошли обе, интервал определяет врач."
+   },
+   "sources": [
+    "https://bio.vet/wiki/privivki/horki/vakcinaciya/",
+    "https://bio.vet/wiki/voprosy/horki/nuzhny-li-privivki-horku/",
+    "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets/infectious-diseases-of-ferrets",
+    "https://www.merckvetmanual.com/all-other-pets/ferrets/routine-health-care-for-ferrets"
+   ]
+  },
+  {
+   "id": "ferret-rabies",
+   "species": "ferret",
+   "category": "core",
+   "vaccine": {
+    "en": "Rabies vaccine",
+    "ru": "Вакцина от бешенства"
+   },
+   "protects_against": {
+    "en": [
+     "rabies"
+    ],
+    "ru": [
+     "бешенство"
+    ]
+   },
+   "first_dose_age_weeks": 12,
+   "series": [
+    {
+     "step": 1,
+     "when": {
+      "age_weeks": 12
+     },
+     "note": {
+      "en": "From 12 weeks (3 months) of age",
+      "ru": "С 12 недель (3 месяцев)"
+     }
+    }
+   ],
+   "revaccination_interval_months": 12,
+   "legal_note": {
+    "en": "In Russia a valid rabies entry in the veterinary passport is needed for travel, boarding and shows.",
+    "ru": "В РФ без действующей отметки о прививке от бешенства хорька не примут в поездку, на передержку и на выставку."
+   },
+   "notes": {
+    "en": "With some vaccines the manufacturer's primary course is two doses — the vet says which scheme applies. Annual revaccination in RF practice. Merck advises giving the distemper and rabies vaccines on different days to lower the risk of a reaction; if both are due at 12 weeks, the vet decides on the spacing.",
+    "ru": "У части вакцин первичный курс по инструкции — две дозы: какая схема нужна, скажет врач. В практике РФ — ежегодная ревакцинация. Merck советует вводить вакцины от чумы и от бешенства в разные дни, чтобы снизить риск реакции: если в 12 недель подошли обе, интервал определяет врач."
+   },
+   "sources": [
+    "https://bio.vet/wiki/privivki/horki/vakcinaciya/",
+    "https://bio.vet/wiki/voprosy/horki/nuzhny-li-privivki-horku/",
+    "https://www.merckvetmanual.com/exotic-and-laboratory-animals/ferrets/management-of-ferrets",
+    "https://www.merckvetmanual.com/all-other-pets/ferrets/routine-health-care-for-ferrets"
    ]
   },
   {
@@ -313,12 +454,13 @@
    },
    "series": [],
    "notes": {
-    "en": "Vaccinate only healthy animals (vet exam before every shot). Deworm 7–14 days before vaccination — parasites blunt the immune response. Stay near the clinic 15–20 minutes after the shot (rare allergic reactions develop within minutes). Entries go into the vaccination passport.",
-    "ru": "Прививают только здоровых животных (осмотр врача перед каждой прививкой). Дегельминтизация за 7–14 дней до вакцинации — паразиты ослабляют иммунный ответ. После укола 15–20 минут рядом с клиникой (редкие аллергические реакции развиваются в первые минуты). Отметки — в ветеринарный паспорт."
+    "en": "Vaccinate only healthy animals (vet exam before every shot). Deworm 7–14 days before vaccination — parasites blunt the immune response. Stay near the clinic 15–20 minutes after the shot, with a ferret — 20–30 minutes in the clinic (rare allergic reactions develop within minutes). Entries go into the vaccination passport.",
+    "ru": "Прививают только здоровых животных (осмотр врача перед каждой прививкой). Дегельминтизация за 7–14 дней до вакцинации — паразиты ослабляют иммунный ответ. После укола 15–20 минут рядом с клиникой, с хорьком — 20–30 минут в клинике (редкие аллергические реакции развиваются в первые минуты). Отметки — в ветеринарный паспорт."
    },
    "sources": [
     "https://bio.vet/wiki/privivki/koshki/kotyata/",
-    "https://bio.vet/wiki/privivki/kroliki/kalendar/"
+    "https://bio.vet/wiki/privivki/kroliki/kalendar/",
+    "https://bio.vet/wiki/privivki/horki/vakcinaciya/"
    ]
   }
  ]

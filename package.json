@@ -1,13 +1,13 @@
 {
   "name": "pet-vaccination-schedules",
-  "version": "0.9.2",
-  "description": "Vet-reviewed typical vaccination schedules for dogs, cats and rabbits",
+  "version": "0.9.3",
+  "description": "Typical vaccination schedules for dogs, cats, rabbits and ferrets (0.9 preview, veterinary sign-off pending)",
   "type": "module",
   "main": "data/schedules.json",
   "exports": { ".": "./data/schedules.json" },
   "files": ["data", "README.md", "LICENSE"],
   "scripts": { "validate": "node scripts/validate.mjs" },
-  "keywords": ["pets", "veterinary", "vaccination", "dataset", "dogs", "cats", "rabbits"],
+  "keywords": ["pets", "veterinary", "vaccination", "dataset", "dogs", "cats", "rabbits", "ferrets"],
   "author": "BioVet veterinary clinic network (https://bio.vet)",
   "license": "CC-BY-4.0"
 }
